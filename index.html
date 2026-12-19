@@ -200,6 +200,53 @@ button.k{box-shadow:0 4px 12px hsl(var(--h) 90% 60%/.22)}
 #setup input{border:1.5px solid rgba(59,130,246,.3)}
 #setup input[type=checkbox]{accent-color:#3b82f6}
 #go{background:linear-gradient(135deg,#38bdf8,#1d4ed8);box-shadow:0 12px 26px rgba(29,78,216,.42)}
+#cvbar button.on{background:rgba(255,255,255,.92);color:#1d4ed8}
+/* ===== ธีมสีรุ้งทั้งเว็บ (รวมหน้าแรก) ===== */
+:root{--ac:#8b5cf6;--ac2:#ec4899;--tx:#2a1b4a;--mu:#6b5b95;--line:rgba(139,92,246,.22);--rb:linear-gradient(90deg,#ff5f6d,#ffa84c,#f6d743,#4fd18b,#3aa8ff,#8b5cf6,#d946ef)}
+body{color:var(--tx);background:linear-gradient(135deg,#ffe0e0,#ffefd5 18%,#fff9cc 34%,#dcfce7 50%,#d6efff 68%,#e4e0ff 84%,#f6dcff);background-attachment:fixed}
+.card{position:relative;overflow:hidden;background:rgba(255,255,255,.72);border:1px solid #fff;box-shadow:0 12px 30px rgba(139,92,246,.2)}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--rb)}
+h1{background:var(--rb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.me{background:linear-gradient(90deg,#ff5f6d,#ffa84c,#d4b100,#2fb872,#2d95e8,#7c4dee,#d946ef);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 8px rgba(139,92,246,.3))}
+.disp{color:#6c3fd1;text-shadow:none}
+#net{background:rgba(79,209,139,.2);color:#0f7a45;border:1px solid rgba(79,209,139,.45)}
+input{border:1px solid rgba(139,92,246,.3);background:rgba(255,255,255,.9);color:var(--tx)}
+input::placeholder{color:#a99bd0}
+input:focus{border-color:#8b5cf6;box-shadow:0 0 0 3px rgba(139,92,246,.28)}
+button{background:linear-gradient(135deg,#8b5cf6,#ec4899);box-shadow:0 8px 20px rgba(139,92,246,.3)}
+button.g{background:linear-gradient(135deg,#4fd18b,#3aa8ff);box-shadow:0 8px 20px rgba(58,168,255,.32)}
+button.r{background:linear-gradient(135deg,#ff4d4d,#e11d48);box-shadow:0 8px 20px rgba(255,77,77,.32)}
+#vidBtn{background:linear-gradient(135deg,#6c63ff,#d946ef)}
+#del{background:rgba(255,168,76,.2);border:1px solid rgba(255,168,76,.55);color:#b45309;box-shadow:none}
+button.k,.ib,.tab,.chip{box-shadow:none}
+button.k{box-shadow:0 4px 12px hsl(var(--h) 90% 60%/.28)}
+.ib{background:rgba(139,92,246,.12);color:#6c3fd1}.ib.g{background:linear-gradient(135deg,#4fd18b,#3aa8ff);color:#fff;box-shadow:none}
+.tab{color:#6b5b95;background:none}
+.tab.on{color:#fff}
+#t-dial.on{background:linear-gradient(135deg,#4fd18b,#3aa8ff)}#t-book.on{background:linear-gradient(135deg,#ff5f9e,#ffa84c)}
+#t-hist.on{background:linear-gradient(135deg,#f5b400,#ff7a1a)}#t-set.on{background:linear-gradient(135deg,#6c63ff,#d946ef)}
+.chip{background:rgba(139,92,246,.1);color:#6c3fd1;border:1px solid rgba(139,92,246,.25)}
+.chip.on{background:linear-gradient(90deg,#ff7a7a,#ffb347,#6edc8c,#4fc3f7,#9b8cff);color:#fff;border-color:transparent;text-shadow:0 1px 3px rgba(0,0,0,.3)}
+.mini{background:rgba(139,92,246,.14);color:#6c3fd1}.mini.on{background:rgba(255,77,77,.3)}
+.av{background:linear-gradient(135deg,#8b5cf6,#ec4899)}.av.in{background:linear-gradient(135deg,#4fd18b,#3aa8ff)}.av.out{background:linear-gradient(135deg,#6c63ff,#d946ef)}.av.miss{background:linear-gradient(135deg,#ff4d4d,#e11d48)}
+#talk{background:linear-gradient(90deg,#ff5f6d,#ffa84c,#f6d743,#4fd18b,#3aa8ff,#8b5cf6);text-shadow:0 1px 4px rgba(0,0,0,.35);box-shadow:0 8px 24px rgba(139,92,246,.35)}
+#talk.r{background:linear-gradient(135deg,#ff4d4d,#e11d48)}
+#sayBtn{background:linear-gradient(135deg,#3aa8ff,#6c63ff)}#addB{background:linear-gradient(135deg,#4fd18b,#3aa8ff)}#addG{background:linear-gradient(135deg,#ffa84c,#ff5f6d)}
+.sw input[type=checkbox]{background:rgba(139,92,246,.25)}
+#dndT:checked{background:#ff4d6d!important}#keepT:checked{background:#4fd18b!important}
+#ov{background:linear-gradient(160deg,#ff5f6d,#ffa84c 20%,#e8c200 36%,#3fbf7f 55%,#3aa8ff 76%,#8b5cf6);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+#ov .lbl{color:#fff}
+#ov .big{background:conic-gradient(#ff4d4d,#ff9f1a,#ffd93d,#3ddc84,#2bb7ff,#6c63ff,#c05cff,#ff4d4d);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+#ov button.g{background:#fff;color:#6c3fd1;text-shadow:none}
+#cv,#rvid{background:#120a24}
+#cvph{background:linear-gradient(160deg,#ff7a7a,#ffb347 22%,#d9c200 38%,#4fd18b 56%,#4fc3f7 76%,#9b8cff)}
+#cvbar button.on,#cvbar button.off{color:#6c3fd1}
+#setup{background:linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,255,255,.72));box-shadow:0 18px 44px rgba(139,92,246,.28)}
+.logo{background:conic-gradient(#ff4d4d,#ff9f1a,#ffd93d,#3ddc84,#2bb7ff,#6c63ff,#c05cff,#ff4d4d);box-shadow:0 10px 28px rgba(139,92,246,.4),0 0 0 9px rgba(255,255,255,.7)}
+#setup .mu{color:#6b5b95}
+#setup input{border:1.5px solid rgba(139,92,246,.3)}
+#setup input[type=checkbox]{accent-color:#8b5cf6}
+#go{background:linear-gradient(90deg,#ff5f6d,#ffa84c,#f6d743,#4fd18b,#3aa8ff,#8b5cf6,#d946ef);text-shadow:0 1px 4px rgba(0,0,0,.35);box-shadow:0 12px 26px rgba(139,92,246,.4)}
 </style>
 </head>
 <body>
@@ -249,10 +296,10 @@ button.k{box-shadow:0 4px 12px hsl(var(--h) 90% 60%/.22)}
 <div id="ov"><div class="lbl" id="ovl">สายเรียกเข้าจาก</div><div class="big" id="ovn">-</div>
  <div class="row"><button class="r" id="rej">วางสาย</button><button class="g" id="acc">รับสาย</button></div><button class="g hide" id="accV" style="max-width:340px">📹 รับสายพร้อมกล้อง</button></div>
 <div id="cv"><video id="rvid" autoplay playsinline></video>
- <div id="cvph"><div class="logo">📞</div><div style="font-size:18px">ไม่มีภาพจากปลายทาง</div></div>
+ <div id="cvph"><div class="logo">📞</div><div id="cvphn" style="font-size:22px;font-weight:500">-</div></div>
  <video id="lvid" autoplay playsinline muted></video>
  <div id="cvtop"><b id="cvn">-</b><span id="cvt">00:00</span></div>
- <div id="cvbar"><button id="micB">🎤</button><button id="camB">📷</button><button id="endB">📵</button></div></div>
+ <div id="cvbar"><button id="micB">🎤</button><button id="camB">📹</button><button id="endB">📵</button></div></div>
 <audio id="aud" autoplay playsinline></audio>
 
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
@@ -263,7 +310,7 @@ const pid=e=>"icm-"+room.toLowerCase().replace(/[^a-z0-9]/g,"")+"-"+e;
 ["room","ext","range"].forEach(k=>{try{$(k).value=localStorage.getItem("ic_"+k)||""}catch(e){}});
 try{$("auto").checked=localStorage.getItem("ic_auto")==="1"}catch(e){}
 
-[1,2,3,4,5,6,7,8,9,"*",0,"#"].forEach((n,i)=>{const b=document.createElement("button");b.className="k";b.style.setProperty("--h",200+(i%4)*10);b.textContent=n;b.onclick=()=>{if(dial.length<8){dial+=n;showDial()}};$("pad").appendChild(b)});
+[1,2,3,4,5,6,7,8,9,"*",0,"#"].forEach((n,i)=>{const b=document.createElement("button");b.className="k";b.style.setProperty("--h",(i*28)%360);b.textContent=n;b.onclick=()=>{if(dial.length<8){dial+=n;showDial()}};$("pad").appendChild(b)});
 $("del").onclick=()=>{dial=dial.slice(0,-1);showDial()};
 
 function beep(){try{const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=880;g.gain.value=.5*S.rv;o.connect(g);g.connect(actx.destination);o.start();o.stop(actx.currentTime+.35)}catch(e){}}
@@ -275,8 +322,10 @@ async function lock(){try{wl=await navigator.wakeLock.request("screen")}catch(e)
 function setKeep(v){S.keep=v;W("keep",v);try{$("keepT").checked=v}catch(e){}
  if(v){try{if(!osc&&actx){osc=actx.createOscillator();const g=actx.createGain();g.gain.value=.0001;osc.connect(g);g.connect(actx.destination);osc.start()}}catch(e){}lock();try{navigator.mediaSession.metadata=new MediaMetadata({title:"Intercom กำลังทำงาน"});navigator.mediaSession.playbackState="playing"}catch(e){}}
  else{try{osc&&osc.stop()}catch(e){}osc=null;try{wl&&wl.release()}catch(e){}wl=null;try{navigator.mediaSession.playbackState="none"}catch(e){}}}
-async function getMic(v){if(mic&&mic.active&&(!v||mic.getVideoTracks().length))return mic;try{mic&&mic.getTracks().forEach(t=>t.stop())}catch(e){}mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true},video:v?{facingMode:"user",width:{ideal:640},height:{ideal:480},frameRate:{ideal:24}}:false});return mic}
-async function getLocal(v){try{return await getMic(v)}catch(e){if(v)return await getMic(false);throw e}}
+async function getMic(){if(mic&&mic.active)return mic;mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});return mic}
+let dummy=null;
+function getDummy(){if(dummy&&dummy.readyState==="live")return dummy;const c=document.createElement("canvas");c.width=160;c.height=120;const g=c.getContext("2d");g.fillStyle="#000";g.fillRect(0,0,160,120);dummy=c.captureStream(1).getVideoTracks()[0];return dummy}
+async function outStream(){const m=await getMic();return new MediaStream([...m.getAudioTracks(),getDummy()])}
 function releaseMic(){if(annCalls.length||curCall)return;try{mic&&mic.getTracks().forEach(t=>t.stop())}catch(e){}mic=null}
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="th-TH";u.volume=S.av;speechSynthesis.speak(u)}catch(e){}}
 function notify(t){try{if(document.hidden&&Notification.permission==="granted")new Notification(t)}catch(e){}}
@@ -302,7 +351,7 @@ function initPeer(){
   else if(e.type==="peer-unavailable"){$("cst").textContent="เลขนี้ไม่ได้ออนไลน์";curCall=null}
   else $("net").textContent="🔴 "+e.type;
  });
- peer.on("connection",c=>c.on("data",d=>{if(d&&d.say){beep();speak(d.say);$("ast").textContent="ประกาศจาก "+d.from+": "+d.say;notify("ประกาศจาก "+d.from)}}));
+ peer.on("connection",c=>c.on("data",d=>{if(d&&d.cam!==undefined){if(peerExt&&c.peer===pid(peerExt)){remoteCam=!!d.cam;updateRemote()}return}if(d&&d.say){beep();speak(d.say);$("ast").textContent="ประกาศจาก "+d.from+": "+d.say;notify("ประกาศจาก "+d.from)}}));
  peer.on("call",call=>{
   const m=call.metadata||{};
   if(m.mode==="announce"){call.answer();attach(call,1);$("ast").textContent="📢 ประกาศสดจาก "+m.from;beep();notify("ประกาศจาก "+m.from);call.on("close",()=>$("ast").textContent="");return}
@@ -312,9 +361,9 @@ function initPeer(){
   call.on("close",()=>{if(pending===call){hideOv();pending=null;addHist("miss",m.from)}endCall(true)});
  });
 }
-function attach(call,ann){call.on("stream",s=>{if(!ann&&call.metadata&&call.metadata.video){openCV(s);return}$("aud").volume=ann?S.av:1;$("aud").srcObject=s;$("aud").play().catch(()=>{})})}
+function attach(call,ann){call.on("stream",s=>{if(!ann){openCV(s,call);return}$("aud").volume=ann?S.av:1;$("aud").srcObject=s;$("aud").play().catch(()=>{})})}
 function hideOv(){$("ov").style.display="none";ring(false)}
-async function accept(cam){if(!pending)return;ring(false);const c=pending;pending=null;curCall=c;addHist("in",c.metadata.from);peerExt=c.metadata.from;try{await getLocal(!!cam)}catch(e){}c.answer(mic||undefined);attach(c);$("ovl").textContent="กำลังสนทนากับ";$("ov").style.display="flex";$("acc").classList.add("hide");$("accV").classList.add("hide");$("rej").textContent="วางสาย"}
+async function accept(cam){if(!pending)return;ring(false);const c=pending;pending=null;curCall=c;addHist("in",c.metadata.from);peerExt=c.metadata.from;let os;try{os=await outStream()}catch(e){}c._startCam=!!cam;c.answer(os);attach(c);openDC(c.metadata.from);$("ovl").textContent="กำลังสนทนากับ";$("ov").style.display="flex";$("acc").classList.add("hide");$("accV").classList.add("hide");$("rej").textContent="วางสาย"}
 function endCall(remote){
  try{if(curCall&&!remote)curCall.close()}catch(e){}
  curCall=null;pending=null;releaseMic();
@@ -326,9 +375,9 @@ $("rej").onclick=()=>{if(pending){try{pending.close()}catch(e){}}endCall(false)}
 $("callBtn").onclick=async()=>{
  if(curCall){endCall(false);return}
  if(!dial)return;if(dial===myExt){$("cst").textContent="โทรหาตัวเองไม่ได้";return}
- const v=wantVid;wantVid=false;try{await getLocal(v)}catch(e){$("cst").textContent="ต้องอนุญาตไมโครโฟน/กล้อง";return}
- const c=peer.call(pid(dial),mic,{metadata:{mode:"call",from:myExt,video:!!(v&&mic.getVideoTracks().length)}});if(!c)return;
- curCall=c;attach(c);addHist("out",dial);peerExt=dial;$("cst").textContent="กำลังโทรหา "+(nm(dial)||dial)+"…";$("callBtn").textContent="📵 วางสาย";$("callBtn").className="r";
+ const v=wantVid;wantVid=false;let os;try{os=await outStream()}catch(e){$("cst").textContent="ต้องอนุญาตไมโครโฟน";return}
+ const c=peer.call(pid(dial),os,{metadata:{mode:"call",from:myExt,video:v}});if(!c)return;
+ curCall=c;attach(c);addHist("out",dial);peerExt=dial;c._startCam=v;openDC(dial);$("cst").textContent="กำลังโทรหา "+(nm(dial)||dial)+"…";$("callBtn").textContent="📵 วางสาย";$("callBtn").className="r";
  c.on("stream",()=>{$("cst").textContent="🟢 กำลังสนทนากับ "+dial});
  c.on("close",()=>endCall(true));
  setTimeout(()=>{if(curCall===c&&$("cst").textContent.startsWith("กำลังโทร")){$("cst").textContent="ไม่มีผู้รับสาย";endCall(false)}},30000);
@@ -351,7 +400,7 @@ const W=(k,v)=>{try{localStorage.setItem("ic_"+k,JSON.stringify(v))}catch(e){}};
 const S={keep:L("keep",false),rv:L("rv",1),av:L("av",1),dnd:L("dnd",false),book:L("book",[]),groups:L("groups",[]),hist:L("hist",[]),grp:-1};
 const nm=n=>{const b=S.book.find(x=>x.n===String(n));return b?b.name:""};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const hue=n=>{let h=0;for(const c of String(n))h=(h*31+c.charCodeAt(0))%360;return 195+h%40};
+const hue=n=>{let h=0;for(const c of String(n))h=(h*31+c.charCodeAt(0))%360;return h};
 function showDial(){$("disp").textContent=dial;$("dname").textContent=nm(dial)}
 function tab(n){["dial","book","hist","set"].forEach(k=>{$("p-"+k).classList.toggle("hide",k!==n);$("t-"+k).classList.toggle("on",k===n)})}
 ["dial","book","hist","set"].forEach(k=>$("t-"+k).onclick=()=>tab(k));
@@ -383,25 +432,37 @@ setDnd(S.dnd);renderBook();
 
 function callVid(n){if(curCall)return;dial=String(n);showDial();tab("dial");wantVid=true;$("callBtn").click()}
 /* ===== วิดีโอคอล ===== */
-let wantVid=false,peerExt="",cvTimer=null,cvT0=0;
+let wantVid=false,peerExt="",cvTimer=null,cvT0=0,camTrack=null,camOn=false,dc=null,remoteCam=false;
 $("vidBtn").onclick=()=>{if(curCall||!dial)return;wantVid=true;$("callBtn").click()};
-function openCV(s){
- $("cvn").textContent=nm(peerExt)||peerExt||"";
- $("rvid").srcObject=s;$("rvid").play().catch(()=>{});
- $("cvph").style.display=s.getVideoTracks().length?"none":"flex";
- const has=mic&&mic.getVideoTracks().length>0;
- if(has)$("lvid").srcObject=new MediaStream(mic.getVideoTracks());
- $("lvid").style.display=has?"block":"none";$("camB").style.display=has?"":"none";
+function updateRemote(){$("cvph").style.display=remoteCam?"none":"flex";$("rvid").style.visibility=remoteCam?"visible":"hidden"}
+function openDC(ext){try{dc&&dc.close()}catch(e){}const d=peer.connect(pid(ext));dc=d;d.on("open",()=>{try{d.send({cam:camOn})}catch(e){}});d.on("close",()=>{if(dc===d)dc=null})}
+function openCV(s,call){
+ const who=nm(peerExt)||peerExt||"";$("cvn").textContent=who;$("cvphn").textContent=who;
+ $("rvid").srcObject=s;$("rvid").play().catch(()=>{});updateRemote();
+ $("lvid").style.display=camOn?"block":"none";
  $("cv").style.display="block";lock();
  if(!cvT0)cvT0=Date.now();clearInterval(cvTimer);
- cvTimer=setInterval(()=>{const t=Math.floor((Date.now()-cvT0)/1000);$("cvt").textContent=String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")},1000)}
+ cvTimer=setInterval(()=>{const t=Math.floor((Date.now()-cvT0)/1000);$("cvt").textContent=String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")},1000);
+ if(call&&call._startCam){call._startCam=false;setCam(true)}}
 function closeCV(){
  $("cv").style.display="none";clearInterval(cvTimer);cvT0=0;$("cvt").textContent="00:00";
- $("rvid").srcObject=null;$("lvid").srcObject=null;peerExt="";
- $("micB").textContent="🎤";$("micB").classList.remove("off");$("camB").textContent="📷";$("camB").classList.remove("off");
+ $("rvid").srcObject=null;$("lvid").srcObject=null;$("lvid").style.display="none";peerExt="";
+ try{camTrack&&camTrack.stop()}catch(e){}camTrack=null;camOn=false;remoteCam=false;
+ try{dc&&dc.close()}catch(e){}dc=null;
+ $("micB").textContent="🎤";$("micB").classList.remove("off");$("camB").classList.remove("on");
  if(!S.keep){try{wl&&wl.release()}catch(e){}wl=null}}
+async function setCam(on){
+ const pc=curCall&&curCall.peerConnection;if(!pc)return;
+ const snd=pc.getSenders().find(x=>x.track&&x.track.kind==="video");if(!snd)return;
+ try{
+  if(on){const cs=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user",width:{ideal:640},height:{ideal:480},frameRate:{ideal:24}}});
+   camTrack=cs.getVideoTracks()[0];await snd.replaceTrack(camTrack);$("lvid").srcObject=new MediaStream([camTrack]);camOn=true}
+  else{await snd.replaceTrack(getDummy());try{camTrack&&camTrack.stop()}catch(e){}camTrack=null;$("lvid").srcObject=null;camOn=false}
+ }catch(e){camOn=false;const old=$("cvn").textContent;$("cvn").textContent="เปิดกล้องไม่ได้ (ตรวจสิทธิ์กล้อง)";setTimeout(()=>{$("cvn").textContent=old},2500)}
+ $("lvid").style.display=camOn?"block":"none";$("camB").classList.toggle("on",camOn);
+ try{dc&&dc.open&&dc.send({cam:camOn})}catch(e){}}
 $("micB").onclick=()=>{const t=mic&&mic.getAudioTracks()[0];if(!t)return;t.enabled=!t.enabled;$("micB").classList.toggle("off",!t.enabled);$("micB").textContent=t.enabled?"🎤":"🔇"};
-$("camB").onclick=()=>{const t=mic&&mic.getVideoTracks()[0];if(!t)return;t.enabled=!t.enabled;$("camB").classList.toggle("off",!t.enabled);$("camB").textContent=t.enabled?"📷":"🚫";$("lvid").style.opacity=t.enabled?1:.25};
+$("camB").onclick=()=>setCam(!camOn);
 $("endB").onclick=()=>endCall(false);
 </script>
 </body>
